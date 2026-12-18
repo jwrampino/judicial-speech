@@ -1,0 +1,31 @@
+# environment.yml
+name: judge
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pillow
+  - pymupdf
+  - tesseract
+  - jupyterlab
+  - ipykernel
+  - pyarrow
+  - fastparquet
+  - pandas
+  - shapely
+  - pyproj
+  - requests
+  - matplotlib
+  - tqdm
+  - python-dotenv
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - pip:
+      - sentence-transformers
+      - pytesseract
+      - paddlepaddle
+      - paddleocr
+      - surya-ocr
