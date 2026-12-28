@@ -1,5 +1,5 @@
 # environment.yml
-name: judge
+name: judicial
 channels:
   - conda-forge
 dependencies:
@@ -23,9 +23,15 @@ dependencies:
   - scipy
   - scikit-learn
   - statsmodels
+  - boto3
+  - psutil
+  - zstandard
   - pip:
       - sentence-transformers
       - pytesseract
       - paddlepaddle
       - paddleocr
       - surya-ocr
+      - gensim
+      - medcat>=2
+      - libtorrent
