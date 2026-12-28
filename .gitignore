@@ -2,3 +2,5 @@ data/*.json
 data/*.xml
 data/*.parquet
 data/*.pdf
+data/*.torrent
+data/*.zst
