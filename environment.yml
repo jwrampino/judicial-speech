@@ -35,3 +35,4 @@ dependencies:
       - gensim
       - medcat>=2
       - libtorrent
+      - remotezip

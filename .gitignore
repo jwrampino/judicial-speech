@@ -1,6 +1,13 @@
+# large local files available in Drive
 data/**/*.json
 data/**/*.xml
 data/**/*.parquet
 data/**/*.pdf
 data/**/*.torrent
 data/**/*.zst
+
+# hidden keys
+.env
+
+# other
+**/__pycache__/
