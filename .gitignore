@@ -6,6 +6,7 @@ data/**/*.pdf
 data/**/*.torrent
 data/**/*.zst
 data/**/*.zip
+data/**/*.rrf
 
 # hidden keys
 .env
