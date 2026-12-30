@@ -5,6 +5,7 @@ data/**/*.parquet
 data/**/*.pdf
 data/**/*.torrent
 data/**/*.zst
+data/**/*.zip
 
 # hidden keys
 .env
