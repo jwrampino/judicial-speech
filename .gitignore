@@ -6,7 +6,14 @@ data/**/*.pdf
 data/**/*.torrent
 data/**/*.zst
 data/**/*.zip
+
+# UMLS
+data/umls/
 data/**/*.rrf
+data/**/*.RRF
+data/reddit/01b-subreddit-filter/concepts.csv
+data/reddit/01b-subreddit-filter/medcat_pack/
+data/reddit/01b-subreddit-filter/vocab/
 
 # hidden keys
 .env
